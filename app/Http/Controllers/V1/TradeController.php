@@ -79,6 +79,29 @@ class TradeController extends Controller
         ], 201);
     }
 
+    public function tradeGimesS3(Request $request)
+    {
+        $userFrom = auth()->user();
+        $userTo = User::findOrFail($request->userto_id);
+        $amount = $request->gimes;
+
+        if ($userFrom->balance < $amount) {
+            return response()->json(['message' => 'Solde insuffisant'], 400);
+        }
+
+        $newTrade = Trade::create([
+            'userfrom_id' => $userFrom->id,
+            'userto_id' => $userTo->id,
+            'gimes' => $amount,
+        ]);
+
+        return response()->json([
+            'trade' => $newTrade,
+            'new_balance' => $userFrom->refresh()->balance,
+            'message' => 'Transaction gérée automatiquement par le Trigger !'
+        ], 201);
+    }
+
 
 
     /**

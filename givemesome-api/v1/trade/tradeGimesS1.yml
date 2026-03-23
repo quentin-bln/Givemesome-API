@@ -5,14 +5,16 @@ info:
 
 http:
   method: POST
-  url: "{{url}}{{version}}/trades/s1?userto_id=2&gimes=1"
+  url: "{{url}}{{version}}/trades/s1?userto_id=2&gimes=50"
   params:
     - name: userto_id
       value: "2"
       type: query
     - name: gimes
-      value: "1"
+      value: "50"
       type: query
+  body:
+    type: multipart-form
   auth:
     type: bearer
     token: "{{token}}"
