@@ -1,0 +1,29 @@
+info:
+  name: pierre dupond
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}{{version}}/login"
+  body:
+    type: multipart-form
+    data:
+      - name: email
+        type: text
+        value: pierredupond@gmail.com
+      - name: password
+        type: text
+        value: "12345678"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: bru.setEnvVar('token', res.body.data.token)
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

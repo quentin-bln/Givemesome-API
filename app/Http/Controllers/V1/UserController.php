@@ -31,4 +31,29 @@ class UserController
         ], 200);
     }
 
+    public function getReceivedTotal()
+    {
+        $user = auth()->user();
+
+        $totalReceived = Trade::where('userto_id', $user->id)->sum('gimes');
+
+        return response()->json([
+            'user_id' => $user->id,
+            'total_received' => (int) $totalReceived,
+            'message' => "You've received $totalReceived gimes since the creation of your account."
+        ], 200);
+    }
+
+    public function getSentTotal()
+    {
+        $user = auth()->user();
+
+        $totalSent = Trade::where('userfrom_id', $user->id)->sum('gimes');
+
+        return response()->json([
+            'user_id' => $user->id,
+            'total_sent' => (int) $totalSent,
+            'message' => "You generously offered a total of $totalSent gimes !"
+        ], 200);
+    }
 }

@@ -102,53 +102,28 @@ class TradeController extends Controller
         ], 201);
     }
 
-
-
-    /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
+    public function getHistory()
     {
-        //
+        $user = auth()->user();
+
+        $trades = Trade::where('userfrom_id', $user->id)
+            ->orWhere('userto_id', $user->id)
+            ->orderBy('created_at', 'desc')
+            ->get()
+            ->map(function ($trade) use ($user) {
+                return [
+                    'id' => $trade->id,
+                    'type' => ($trade->userfrom_id == $user->id) ? 'SENT' : 'RECEIVED',
+                    'with_user_id' => ($trade->userfrom_id == $user->id) ? $trade->userto_id : $trade->userfrom_id,
+                    'amount' => $trade->gimes,
+                    'date' => $trade->created_at
+                ];
+            });
+
+        return response()->json([
+            "user_id" => $user->id,
+            "history" => $trades
+        ], 200);
     }
 
-    /**
-     * Store a newly created resource in storage.
-     */
-    public function store(StoreTradeRequest $request)
-    {
-        //
-    }
-
-    /**
-     * Display the specified resource.
-     */
-    public function show(Trade $trade)
-    {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Trade $trade)
-    {
-        //
-    }
-
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(UpdateTradeRequest $request, Trade $trade)
-    {
-        //
-    }
-
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(Trade $trade)
-    {
-        //
-    }
 }

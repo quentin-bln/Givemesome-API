@@ -1,0 +1,8 @@
+name: givemesome-api
+variables:
+  - name: url
+    value: http://givemesome.test/api/
+  - name: version
+    value: v1
+  - secret: true
+    name: token

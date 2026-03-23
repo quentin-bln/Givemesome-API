@@ -17,6 +17,10 @@ Route::prefix('v1')->group(function () {
         Route::post('trades/s2', [\App\Http\Controllers\V1\TradeController::class, 'tradeGimesS2']);
         Route::post('trades/s3', [\App\Http\Controllers\V1\TradeController::class, 'tradeGimesS3']);
         Route::get('balances', [\App\Http\Controllers\V1\UserController::class, 'getBalance']);
+        Route::get('trades', [\App\Http\Controllers\V1\TradeController::class, 'getHistory']);
+        Route::get('donations/forme', [\App\Http\Controllers\V1\UserController::class, 'getReceivedTotal']);
+        Route::get('donations/forus', [\App\Http\Controllers\V1\UserController::class, 'getSentTotal']);
+
 
     });
 });
