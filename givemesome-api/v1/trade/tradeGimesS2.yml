@@ -5,13 +5,13 @@ info:
 
 http:
   method: POST
-  url: "{{url}}{{version}}/trades/s2?userto_id=2&gimes=5"
+  url: "{{url}}{{version}}/trades/s2?userto_id=3&gimes=10"
   params:
     - name: userto_id
-      value: "2"
+      value: "3"
       type: query
     - name: gimes
-      value: "5"
+      value: "10"
       type: query
   auth:
     type: bearer

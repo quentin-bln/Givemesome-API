@@ -48,7 +48,8 @@ class UserController
     {
         $user = auth()->user();
 
-        $totalSent = Trade::where('userfrom_id', $user->id)->sum('gimes');
+        $trades = Trade::where('userfrom_id', $user->id);
+        $totalSent= $trades->sum('gimes');
 
         return response()->json([
             'user_id' => $user->id,

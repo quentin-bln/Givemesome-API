@@ -3,7 +3,7 @@
 
 
 <aside>
-    <strong>Base URL</strong>: <code>http://givemesome.test/api/v1</code>
+    <strong>Base URL</strong>: <code>http://givemesome-api.test</code>
 </aside>
 
     This documentation aims to provide all the information you need to work with our API.

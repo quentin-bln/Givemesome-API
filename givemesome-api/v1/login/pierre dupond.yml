@@ -11,7 +11,7 @@ http:
     data:
       - name: email
         type: text
-        value: pierredupond@gmail.com
+        value: profjonathanhauck@gmail.com
       - name: password
         type: text
         value: "12345678"

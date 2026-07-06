@@ -26,7 +26,7 @@
             </style>
 
     <script>
-        var tryItOutBaseUrl = "http://givemesome.test/api/v1";
+        var tryItOutBaseUrl = "http://givemesome-api.test";
         var useCsrf = Boolean();
         var csrfUrl = "/sanctum/csrf-cookie";
     </script>
@@ -106,7 +106,7 @@
     </ul>
 
     <ul class="toc-footer" id="last-updated">
-        <li>Last updated: March 31, 2026</li>
+        <li>Last updated: April 1, 2026</li>
     </ul>
 </div>
 
@@ -115,7 +115,7 @@
     <div class="content">
         <h1 id="introduction">Introduction</h1>
 <aside>
-    <strong>Base URL</strong>: <code>http://givemesome.test/api/v1</code>
+    <strong>Base URL</strong>: <code>http://givemesome-api.test</code>
 </aside>
 <pre><code>This documentation aims to provide all the information you need to work with our API.
 
@@ -142,7 +142,7 @@ You can switch the language used with the tabs at the top right (or from the nav
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://givemesome.test/api/v1/api/v1/login" \
+    "http://givemesome-api.test/api/v1/login" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json" \
     --data "{
@@ -154,7 +154,7 @@ You can switch the language used with the tabs at the top right (or from the nav
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/login"
+    "http://givemesome-api.test/api/v1/login"
 );
 
 const headers = {
@@ -288,14 +288,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://givemesome.test/api/v1/api/v1/trades/s1" \
+    "http://givemesome-api.test/api/v1/trades/s1" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/trades/s1"
+    "http://givemesome-api.test/api/v1/trades/s1"
 );
 
 const headers = {
@@ -399,14 +399,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://givemesome.test/api/v1/api/v1/trades/s2" \
+    "http://givemesome-api.test/api/v1/trades/s2" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/trades/s2"
+    "http://givemesome-api.test/api/v1/trades/s2"
 );
 
 const headers = {
@@ -510,14 +510,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request POST \
-    "http://givemesome.test/api/v1/api/v1/trades/s3" \
+    "http://givemesome-api.test/api/v1/trades/s3" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/trades/s3"
+    "http://givemesome-api.test/api/v1/trades/s3"
 );
 
 const headers = {
@@ -621,14 +621,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://givemesome.test/api/v1/api/v1/balances" \
+    --get "http://givemesome-api.test/api/v1/balances" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/balances"
+    "http://givemesome-api.test/api/v1/balances"
 );
 
 const headers = {
@@ -748,14 +748,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://givemesome.test/api/v1/api/v1/trades" \
+    --get "http://givemesome-api.test/api/v1/trades" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/trades"
+    "http://givemesome-api.test/api/v1/trades"
 );
 
 const headers = {
@@ -875,14 +875,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://givemesome.test/api/v1/api/v1/donations/forme" \
+    --get "http://givemesome-api.test/api/v1/donations/forme" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/donations/forme"
+    "http://givemesome-api.test/api/v1/donations/forme"
 );
 
 const headers = {
@@ -1002,14 +1002,14 @@ You can check the Dev Tools console for debugging information.</code></pre>
 
 <div class="bash-example">
     <pre><code class="language-bash">curl --request GET \
-    --get "http://givemesome.test/api/v1/api/v1/donations/forus" \
+    --get "http://givemesome-api.test/api/v1/donations/forus" \
     --header "Content-Type: application/json" \
     --header "Accept: application/json"</code></pre></div>
 
 
 <div class="javascript-example">
     <pre><code class="language-javascript">const url = new URL(
-    "http://givemesome.test/api/v1/api/v1/donations/forus"
+    "http://givemesome-api.test/api/v1/donations/forus"
 );
 
 const headers = {
